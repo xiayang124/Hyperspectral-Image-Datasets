@@ -3,7 +3,7 @@ This is a repo for those HSI dataset that cannot download.
 
 ## Datasets Included
 - Indian Pines (Only Corrected): Image + Ground Truth, mat format
-- Houston 2013: Image + Ground Truth, mat format
+- Houston 2013: Image + Ground Truth, mat format (p.s. As the GRSS require, if you wish to use the data, please be sure to email them and provide them Name, website: https://machinelearning.ee.uh.edu/2013-ieee-grss-data-fusion-contest/)
 - Salinas: Image + Ground Truth, mat format
 - Pavia University: Image + Ground Truth, mat format
 
